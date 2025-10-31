@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miguel Marquez | Full Stack Developer</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Poppins:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <div class="logo">Miguel Marquez | Full Stack</div>
+      <ul class="nav-links">
+        <li><a href="#hero">Welcome</a></li>
+        <li><a href="#tree-section">Profile Viewer</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="hero">
+    <div class="hero-content">
+      <h1>Miguel Marquez</h1>
+      <p>Full Stack Developer | Python, SQL & Data Analyst Expert</p>
+      <a href="#tree-section" class="btn-primary">Welcome</a>
+    </div>
+  </header>
+
+
+ <!-- Treeview / Profile Viewer -->
+<section id="tree-section" class="section bg-light">
+  <div class="container center-content">
+    <h2 class="section-title">Profile Viewer</h2>
+    <p class="section-subtitle">Select a category to explore mine professional background from my Database.</p>
+
+    <div class="selector-box">
+      <label for="category-select">Category:</label>
+      <select id="category-select" class="styled-select">
+        <option value="">-- Select Category --</option>
+        <option value="skills">Skills</option>
+        <option value="experience">Experience</option>
+        <option value="education">Education</option>
+
+      </select>
+    </div>
+
+    <div id="treeview" class="results-container"></div>
+
+  </div>
+</section>
+
+
+  <!-- Footer / Contact -->
+  <footer id="contact" class="footer">
+    <div class="footer-logo">MM</div>
+    <div class="footer-info-columns">
+      <div class="footer-column">
+        <p class="footer-title">EMAIL</p>
+        <p>
+          <a href="mailto:marquez7miguel@gmail.com?subject=Hi-%20We%20are%20excited%20about%20your%20profile&body=Hello%20Miguel,%0D%0A%0D%0AGood%20day,%0D%0A%0D%0AWe%20are%20excited%20about%20your%20profile%20and%20would%20like%20to%20know%20you%20a%20bit%20more.%0D%0A%0D%0ALet's%20schedule%20a%20meeting!%0D%0A%0D%0APlatform:%0D%0ADate:%0D%0ATime:%0D%0A%0D%0ARegards,">
+            marquez7miguel@gmail.com
+          </a>
+        </p>
+      </div>
+      <div class="footer-column">
+        <p class="footer-title">PHONE</p>
+        <p>+507-65226088</p>
+      </div>
+    </div>
+    <p class="footer-copy">© 2025 Miguel Marquez. All rights reserved.</p>
+  </footer>
+
+  <!-- JavaScript for Treeview -->
+  
+
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
